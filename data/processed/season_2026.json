@@ -1,0 +1,2045 @@
+{
+ "checks": {
+  "player_weeks_rescored": 2527,
+  "mismatches": 0
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "score": 126.51,
+   "opp": "kaushalpartani",
+   "opp_score": 166.05,
+   "median": 131.02,
+   "rank": 8,
+   "opp_rank": 2,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 132.2
+  },
+  {
+   "week": 2,
+   "score": 155.02,
+   "opp": "jefegreen",
+   "opp_score": 119.48,
+   "median": 128.25,
+   "rank": 2,
+   "opp_rank": 10,
+   "h2h": true,
+   "beat_median": true,
+   "projected": 131.9
+  },
+  {
+   "week": 3,
+   "score": 112.78,
+   "opp": "karpunch2",
+   "opp_score": 139.14,
+   "median": 139.55,
+   "rank": 10,
+   "opp_rank": 8,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 126.2
+  },
+  {
+   "week": 4,
+   "score": 111.58,
+   "opp": "ruchor",
+   "opp_score": 196.07,
+   "median": 125.26,
+   "rank": 9,
+   "opp_rank": 2,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 99.4
+  },
+  {
+   "week": 5,
+   "score": 134.84,
+   "opp": "nav1999",
+   "opp_score": 78.96,
+   "median": 138.08,
+   "rank": 7,
+   "opp_rank": 12,
+   "h2h": true,
+   "beat_median": false,
+   "projected": 124.7
+  },
+  {
+   "week": 6,
+   "score": 99.76,
+   "opp": "pandanz",
+   "opp_score": 131.18,
+   "median": 125.47,
+   "rank": 9,
+   "opp_rank": 5,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 118.1
+  },
+  {
+   "week": 7,
+   "score": 103.41,
+   "opp": "mk1123",
+   "opp_score": 134.01,
+   "median": 127.67,
+   "rank": 10,
+   "opp_rank": 5,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 106.5
+  },
+  {
+   "week": 8,
+   "score": 136.43,
+   "opp": "kseth100",
+   "opp_score": 173.98,
+   "median": 136.31,
+   "rank": 6,
+   "opp_rank": 2,
+   "h2h": false,
+   "beat_median": true,
+   "projected": 126.4
+  },
+  {
+   "week": 9,
+   "score": 142.18,
+   "opp": "fleaflicker47",
+   "opp_score": 97.27,
+   "median": 133.78,
+   "rank": 3,
+   "opp_rank": 10,
+   "h2h": true,
+   "beat_median": true,
+   "projected": 121.0
+  },
+  {
+   "week": 10,
+   "score": 149.16,
+   "opp": "june3573",
+   "opp_score": 232.86,
+   "median": 145.58,
+   "rank": 5,
+   "opp_rank": 1,
+   "h2h": false,
+   "beat_median": true,
+   "projected": 130.0
+  },
+  {
+   "week": 11,
+   "score": 128.66,
+   "opp": "djj66",
+   "opp_score": 160.95,
+   "median": 125.39,
+   "rank": 6,
+   "opp_rank": 1,
+   "h2h": false,
+   "beat_median": true,
+   "projected": 135.7
+  },
+  {
+   "week": 12,
+   "score": 106.86,
+   "opp": "kaushalpartani",
+   "opp_score": 157.28,
+   "median": 126.81,
+   "rank": 12,
+   "opp_rank": 4,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 124.3
+  },
+  {
+   "week": 13,
+   "score": 136.32,
+   "opp": "jefegreen",
+   "opp_score": 99.67,
+   "median": 121.69,
+   "rank": 4,
+   "opp_rank": 8,
+   "h2h": true,
+   "beat_median": true,
+   "projected": 104.8
+  },
+  {
+   "week": 14,
+   "score": 105.88,
+   "opp": "karpunch2",
+   "opp_score": 162.53,
+   "median": 130.7,
+   "rank": 9,
+   "opp_rank": 2,
+   "h2h": false,
+   "beat_median": false,
+   "projected": 111.1
+  },
+  {
+   "week": 15,
+   "score": 105.52,
+   "opp": "pandanz",
+   "opp_score": 110.18,
+   "median": 145.68,
+   "rank": 10,
+   "opp_rank": 9,
+   "h2h": false,
+   "beat_median": null,
+   "projected": 123.2
+  },
+  {
+   "week": 16,
+   "score": 152.42,
+   "opp": "jefegreen",
+   "opp_score": 91.79,
+   "median": 119.33,
+   "rank": 4,
+   "opp_rank": 12,
+   "h2h": true,
+   "beat_median": null,
+   "projected": 128.6
+  }
+ ],
+ "teams": [
+  {
+   "team": "kaushalpartani",
+   "wins": 20,
+   "losses": 8,
+   "h2h": 10,
+   "median": 10,
+   "pf": 1991.85,
+   "pa": 1794.12,
+   "expected_h2h": 9.55,
+   "luck": 0.45,
+   "optimal": 2087.1,
+   "efficiency": 0.954,
+   "autopilot": 1938.2,
+   "vs_autopilot": 53.7
+  },
+  {
+   "team": "june3573",
+   "wins": 19,
+   "losses": 9,
+   "h2h": 10,
+   "median": 9,
+   "pf": 1985.26,
+   "pa": 1779.34,
+   "expected_h2h": 8.45,
+   "luck": 1.55,
+   "optimal": 2203.2,
+   "efficiency": 0.901,
+   "autopilot": 1995.5,
+   "vs_autopilot": -10.2
+  },
+  {
+   "team": "kseth100",
+   "wins": 19,
+   "losses": 9,
+   "h2h": 8,
+   "median": 11,
+   "pf": 1968.33,
+   "pa": 1888.28,
+   "expected_h2h": 9.18,
+   "luck": -1.18,
+   "optimal": 2132.8,
+   "efficiency": 0.923,
+   "autopilot": 1971.8,
+   "vs_autopilot": -3.5
+  },
+  {
+   "team": "karpunch2",
+   "wins": 19,
+   "losses": 9,
+   "h2h": 9,
+   "median": 10,
+   "pf": 1937.75,
+   "pa": 1742.95,
+   "expected_h2h": 8.27,
+   "luck": 0.73,
+   "optimal": 2238.0,
+   "efficiency": 0.866,
+   "autopilot": 1978.7,
+   "vs_autopilot": -41.0
+  },
+  {
+   "team": "ruchor",
+   "wins": 17,
+   "losses": 11,
+   "h2h": 10,
+   "median": 7,
+   "pf": 1947.72,
+   "pa": 1573.44,
+   "expected_h2h": 7.82,
+   "luck": 2.18,
+   "optimal": 2099.3,
+   "efficiency": 0.928,
+   "autopilot": 1942.0,
+   "vs_autopilot": 5.8
+  },
+  {
+   "team": "djj66",
+   "wins": 14,
+   "losses": 14,
+   "h2h": 8,
+   "median": 6,
+   "pf": 1972.57,
+   "pa": 1712.89,
+   "expected_h2h": 8.36,
+   "luck": -0.36,
+   "optimal": 2170.8,
+   "efficiency": 0.909,
+   "autopilot": 1991.6,
+   "vs_autopilot": -19.0
+  },
+  {
+   "team": "pandanz",
+   "wins": 12,
+   "losses": 16,
+   "h2h": 6,
+   "median": 6,
+   "pf": 1773.43,
+   "pa": 1849.68,
+   "expected_h2h": 6.0,
+   "luck": 0.0,
+   "optimal": 2008.6,
+   "efficiency": 0.883,
+   "autopilot": 1785.8,
+   "vs_autopilot": -12.3
+  },
+  {
+   "team": "fleaflicker47",
+   "wins": 11,
+   "losses": 17,
+   "h2h": 6,
+   "median": 5,
+   "pf": 1694.85,
+   "pa": 2015.17,
+   "expected_h2h": 5.09,
+   "luck": 0.91,
+   "optimal": 1912.2,
+   "efficiency": 0.886,
+   "autopilot": 1758.8,
+   "vs_autopilot": -64.0
+  },
+  {
+   "team": "nav1999",
+   "wins": 11,
+   "losses": 17,
+   "h2h": 5,
+   "median": 6,
+   "pf": 1667.22,
+   "pa": 1822.25,
+   "expected_h2h": 5.09,
+   "luck": -0.09,
+   "optimal": 1936.6,
+   "efficiency": 0.861,
+   "autopilot": 1769.4,
+   "vs_autopilot": -102.2
+  },
+  {
+   "team": "bmi8",
+   "wins": 10,
+   "losses": 18,
+   "h2h": 4,
+   "median": 6,
+   "pf": 1749.39,
+   "pa": 2049.43,
+   "expected_h2h": 6.18,
+   "luck": -2.18,
+   "optimal": 1954.6,
+   "efficiency": 0.895,
+   "autopilot": 1759.2,
+   "vs_autopilot": -9.8
+  },
+  {
+   "team": "jefegreen",
+   "wins": 9,
+   "losses": 19,
+   "h2h": 4,
+   "median": 5,
+   "pf": 1685.74,
+   "pa": 1956.1,
+   "expected_h2h": 5.64,
+   "luck": -1.64,
+   "optimal": 1891.8,
+   "efficiency": 0.891,
+   "autopilot": 1696.7,
+   "vs_autopilot": -11.0
+  },
+  {
+   "team": "mk1123",
+   "wins": 7,
+   "losses": 21,
+   "h2h": 4,
+   "median": 3,
+   "pf": 1609.69,
+   "pa": 1800.15,
+   "expected_h2h": 4.36,
+   "luck": -0.36,
+   "optimal": 1890.9,
+   "efficiency": 0.851,
+   "autopilot": 1624.4,
+   "vs_autopilot": -14.7
+  }
+ ],
+ "schedule_swap": {
+  "djj66": 5,
+  "pandanz": 5,
+  "ruchor": 8,
+  "june3573": 7,
+  "fleaflicker47": 4,
+  "mk1123": 7,
+  "kaushalpartani": 6,
+  "karpunch2": 7,
+  "kseth100": 5,
+  "jefegreen": 6,
+  "nav1999": 8
+ },
+ "opp_above_own_avg": 14.5,
+ "p_4_or_fewer_h2h": 0.144,
+ "slots": [
+  {
+   "slot": "QB",
+   "me": 26.14,
+   "league": 21.58,
+   "rank": 3
+  },
+  {
+   "slot": "RB",
+   "me": 32.07,
+   "league": 34.58,
+   "rank": 7
+  },
+  {
+   "slot": "WR",
+   "me": 26.88,
+   "league": 31.16,
+   "rank": 9
+  },
+  {
+   "slot": "TE",
+   "me": 8.97,
+   "league": 11.14,
+   "rank": 7
+  },
+  {
+   "slot": "FLEX",
+   "me": 21.28,
+   "league": 24.15,
+   "rank": 9
+  },
+  {
+   "slot": "DEF",
+   "me": 9.62,
+   "league": 8.25,
+   "rank": 3
+  }
+ ],
+ "replacement": {
+  "QB": 278.0,
+  "RB": 140.7,
+  "WR": 139.7,
+  "TE": 127.35,
+  "DEF": 108.7
+ },
+ "my_picks": [
+  {
+   "pick": 2,
+   "round": 1,
+   "player": "Ja'Marr Chase",
+   "pos": "WR",
+   "points": 323.45,
+   "games": 15,
+   "vor": 183.8,
+   "nearby_vor": 197.7,
+   "best_after": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "pick": 6,
+     "points": 443.98
+    },
+    {
+     "player": "Christian McCaffrey",
+     "pick": 5,
+     "points": 349.85
+    }
+   ]
+  },
+  {
+   "pick": 23,
+   "round": 2,
+   "player": "Josh Allen",
+   "pos": "QB",
+   "points": 410.33,
+   "games": 15,
+   "vor": 132.3,
+   "nearby_vor": 66.4,
+   "best_after": [
+    {
+     "player": "Chris Olave",
+     "pick": 28,
+     "points": 294.05
+    },
+    {
+     "player": "George Pickens",
+     "pick": 24,
+     "points": 255.4
+    }
+   ]
+  },
+  {
+   "pick": 35,
+   "round": 3,
+   "player": "Breece Hall",
+   "pos": "RB",
+   "points": 133.8,
+   "games": 10,
+   "vor": -6.9,
+   "nearby_vor": 2.1,
+   "best_after": [
+    {
+     "player": "Joe Burrow",
+     "pick": 37,
+     "points": 438.44
+    },
+    {
+     "player": "Bucky Irving",
+     "pick": 42,
+     "points": 278.4
+    }
+   ]
+  },
+  {
+   "pick": 38,
+   "round": 4,
+   "player": "Javonte Williams",
+   "pos": "RB",
+   "points": 277.25,
+   "games": 15,
+   "vor": 136.6,
+   "nearby_vor": 40.7,
+   "best_after": [
+    {
+     "player": "Bucky Irving",
+     "pick": 42,
+     "points": 278.4
+    },
+    {
+     "player": "D'Andre Swift",
+     "pick": 44,
+     "points": 257.4
+    }
+   ]
+  },
+  {
+   "pick": 59,
+   "round": 5,
+   "player": "Terry McLaurin",
+   "pos": "WR",
+   "points": 48.75,
+   "games": 5,
+   "vor": -90.9,
+   "nearby_vor": 40.8,
+   "best_after": [
+    {
+     "player": "Christian Watson",
+     "pick": 63,
+     "points": 299.63
+    },
+    {
+     "player": "Bhayshul Tuten",
+     "pick": 66,
+     "points": 215.85
+    }
+   ]
+  },
+  {
+   "pick": 62,
+   "round": 6,
+   "player": "Tyler Warren",
+   "pos": "TE",
+   "points": 149.2,
+   "games": 13,
+   "vor": 21.8,
+   "nearby_vor": 22.3,
+   "best_after": [
+    {
+     "player": "Christian Watson",
+     "pick": 63,
+     "points": 299.63
+    },
+    {
+     "player": "Jaylen Warren",
+     "pick": 72,
+     "points": 224.5
+    }
+   ]
+  },
+  {
+   "pick": 83,
+   "round": 7,
+   "player": "Rico Dowdle",
+   "pos": "RB",
+   "points": 87.0,
+   "games": 12,
+   "vor": -53.7,
+   "nearby_vor": 0.9,
+   "best_after": [
+    {
+     "player": "Blake Corum",
+     "pick": 85,
+     "points": 239.75
+    },
+    {
+     "player": "George Kittle",
+     "pick": 90,
+     "points": 214.15
+    }
+   ]
+  },
+  {
+   "pick": 86,
+   "round": 8,
+   "player": "Michael Pittman Jr.",
+   "pos": "WR",
+   "points": 28.0,
+   "games": 8,
+   "vor": -111.7,
+   "nearby_vor": 24.5,
+   "best_after": [
+    {
+     "player": "George Kittle",
+     "pick": 90,
+     "points": 214.15
+    },
+    {
+     "player": "Caleb Williams",
+     "pick": 92,
+     "points": 278.0
+    }
+   ]
+  },
+  {
+   "pick": 107,
+   "round": 9,
+   "player": "Dalton Kincaid",
+   "pos": "TE",
+   "points": 147.85,
+   "games": 14,
+   "vor": 20.5,
+   "nearby_vor": -32.2,
+   "best_after": [
+    {
+     "player": "Isaiah Likely",
+     "pick": 109,
+     "points": 244.4
+    },
+    {
+     "player": "Tyler Allgeier",
+     "pick": 115,
+     "points": 178.95
+    }
+   ]
+  },
+  {
+   "pick": 110,
+   "round": 10,
+   "player": "Josh Downs",
+   "pos": "WR",
+   "points": 139.7,
+   "games": 16,
+   "vor": 0.0,
+   "nearby_vor": -36.0,
+   "best_after": [
+    {
+     "player": "Tyler Allgeier",
+     "pick": 115,
+     "points": 178.95
+    },
+    {
+     "player": "Jalen Coker",
+     "pick": 117,
+     "points": 177.8
+    }
+   ]
+  },
+  {
+   "pick": 131,
+   "round": 11,
+   "player": "Khalil Shakir",
+   "pos": "WR",
+   "points": 217.4,
+   "games": 15,
+   "vor": 77.7,
+   "nearby_vor": 8.3,
+   "best_after": [
+    {
+     "player": "Jonah Coleman",
+     "pick": 135,
+     "points": 180.85
+    },
+    {
+     "player": "Jacksonville Jaguars",
+     "pick": 141,
+     "points": 113.7
+    }
+   ]
+  },
+  {
+   "pick": 134,
+   "round": 12,
+   "player": "Denzel Boston",
+   "pos": "WR",
+   "points": 143.65,
+   "games": 14,
+   "vor": 4.0,
+   "nearby_vor": 1.7,
+   "best_after": [
+    {
+     "player": "Jared Goff",
+     "pick": 143,
+     "points": 345.92
+    },
+    {
+     "player": "Jonah Coleman",
+     "pick": 135,
+     "points": 180.85
+    }
+   ]
+  },
+  {
+   "pick": 155,
+   "round": 13,
+   "player": "Philadelphia Eagles",
+   "pos": "DEF",
+   "points": 68.2,
+   "games": 15,
+   "vor": -40.5,
+   "nearby_vor": -49.8,
+   "best_after": [
+    {
+     "player": "Emmett Johnson",
+     "pick": 156,
+     "points": 177.4
+    },
+    {
+     "player": "Tampa Bay Buccaneers",
+     "pick": 164,
+     "points": 127.45
+    }
+   ]
+  },
+  {
+   "pick": 158,
+   "round": 14,
+   "player": "Dalton Schultz",
+   "pos": "TE",
+   "points": 117.15,
+   "games": 15,
+   "vor": -10.2,
+   "nearby_vor": -39.7,
+   "best_after": [
+    {
+     "player": "Tampa Bay Buccaneers",
+     "pick": 164,
+     "points": 127.45
+    },
+    {
+     "player": "Detroit Lions",
+     "pick": 162,
+     "points": 120.35
+    }
+   ]
+  }
+ ],
+ "model_n": 156,
+ "model": {
+  "AI draft board": 0.512,
+  "Expert consensus": 0.502,
+  "Sleeper ADP": 0.503,
+  "Our league's picks": 0.512
+ },
+ "model_by_pos": {
+  "QB": {
+   "AI draft board": 0.2,
+   "Expert consensus": 0.18,
+   "Sleeper ADP": 0.11
+  },
+  "RB": {
+   "AI draft board": 0.52,
+   "Expert consensus": 0.51,
+   "Sleeper ADP": 0.53
+  },
+  "WR": {
+   "AI draft board": 0.6,
+   "Expert consensus": 0.61,
+   "Sleeper ADP": 0.59
+  },
+  "TE": {
+   "AI draft board": 0.6,
+   "Expert consensus": 0.6,
+   "Sleeper ADP": 0.54
+  }
+ },
+ "model_vs_consensus": {
+  "pairs": 421,
+  "ai_right": 230
+ },
+ "scoring_ratio_r": {
+  "QB": 0.52,
+  "RB": 0.14,
+  "WR": 0.26,
+  "TE": 0.09
+ },
+ "draft_teams": [
+  {
+   "team": "bmi8",
+   "pf": 1749.39,
+   "projected": 2320,
+   "draft_vor": 577,
+   "games_missed_top8": 27
+  },
+  {
+   "team": "pandanz",
+   "pf": 1773.43,
+   "projected": 2279,
+   "draft_vor": 588,
+   "games_missed_top8": 23
+  },
+  {
+   "team": "kseth100",
+   "pf": 1968.33,
+   "projected": 2241,
+   "draft_vor": 450,
+   "games_missed_top8": 38
+  },
+  {
+   "team": "ruchor",
+   "pf": 1947.72,
+   "projected": 2225,
+   "draft_vor": 786,
+   "games_missed_top8": 16
+  },
+  {
+   "team": "fleaflicker47",
+   "pf": 1694.85,
+   "projected": 2208,
+   "draft_vor": 214,
+   "games_missed_top8": 31
+  },
+  {
+   "team": "jefegreen",
+   "pf": 1685.74,
+   "projected": 2205,
+   "draft_vor": 610,
+   "games_missed_top8": 21
+  },
+  {
+   "team": "karpunch2",
+   "pf": 1937.75,
+   "projected": 2179,
+   "draft_vor": 770,
+   "games_missed_top8": 8
+  },
+  {
+   "team": "kaushalpartani",
+   "pf": 1991.85,
+   "projected": 2168,
+   "draft_vor": 789,
+   "games_missed_top8": 31
+  },
+  {
+   "team": "june3573",
+   "pf": 1985.26,
+   "projected": 2163,
+   "draft_vor": 972,
+   "games_missed_top8": 13
+  },
+  {
+   "team": "djj66",
+   "pf": 1972.57,
+   "projected": 2160,
+   "draft_vor": 774,
+   "games_missed_top8": 12
+  },
+  {
+   "team": "nav1999",
+   "pf": 1667.22,
+   "projected": 2106,
+   "draft_vor": 396,
+   "games_missed_top8": 26
+  },
+  {
+   "team": "mk1123",
+   "pf": 1609.69,
+   "projected": 2012,
+   "draft_vor": 476,
+   "games_missed_top8": 9
+  }
+ ],
+ "draft_corr": {
+  "projected_vs_pf": 0.24,
+  "draft_vor_vs_pf": 0.72
+ },
+ "qb_totals": [
+  {
+   "player": "Joe Burrow",
+   "points": 438.44
+  },
+  {
+   "player": "Josh Allen",
+   "points": 410.33
+  },
+  {
+   "player": "Brock Purdy",
+   "points": 394.33
+  },
+  {
+   "player": "Dak Prescott",
+   "points": 389.08
+  },
+  {
+   "player": "Jordan Love",
+   "points": 365.93
+  },
+  {
+   "player": "Bryce Young",
+   "points": 353.14
+  },
+  {
+   "player": "Jared Goff",
+   "points": 345.92
+  },
+  {
+   "player": "C.J. Stroud",
+   "points": 338.98
+  },
+  {
+   "player": "Kirk Cousins",
+   "points": 318.3
+  },
+  {
+   "player": "Patrick Mahomes",
+   "points": 314.69
+  },
+  {
+   "player": "Cam Ward",
+   "points": 282.18
+  },
+  {
+   "player": "Trevor Lawrence",
+   "points": 279.88
+  }
+ ],
+ "chase_bijan": {
+  "Ja'Marr Chase": {
+   "points": 323.45,
+   "games": 15,
+   "reg_points": 277.6,
+   "adp_ppr": 3.5,
+   "ecr": 1.49,
+   "ai_proj": 397,
+   "ai_sd": 88
+  },
+  "Bijan Robinson": {
+   "points": 307.1,
+   "games": 14,
+   "reg_points": 292.1,
+   "adp_ppr": 2.7,
+   "ecr": 4.19,
+   "ai_proj": 357,
+   "ai_sd": 93
+  }
+ },
+ "pickups_by_team": [
+  {
+   "team": "karpunch2",
+   "adds": 62,
+   "spent": 104,
+   "started_points": 809.0,
+   "starts": 62
+  },
+  {
+   "team": "fleaflicker47",
+   "adds": 27,
+   "spent": 69,
+   "started_points": 767.6,
+   "starts": 59
+  },
+  {
+   "team": "kseth100",
+   "adds": 39,
+   "spent": 94,
+   "started_points": 670.5,
+   "starts": 47
+  },
+  {
+   "team": "kaushalpartani",
+   "adds": 39,
+   "spent": 98,
+   "started_points": 617.4,
+   "starts": 53
+  },
+  {
+   "team": "mk1123",
+   "adds": 40,
+   "spent": 100,
+   "started_points": 594.9,
+   "starts": 54
+  },
+  {
+   "team": "ruchor",
+   "adds": 47,
+   "spent": 96,
+   "started_points": 533.8,
+   "starts": 47
+  },
+  {
+   "team": "nav1999",
+   "adds": 10,
+   "spent": 10,
+   "started_points": 523.8,
+   "starts": 45
+  },
+  {
+   "team": "jefegreen",
+   "adds": 30,
+   "spent": 178,
+   "started_points": 438.6,
+   "starts": 61
+  },
+  {
+   "team": "bmi8",
+   "adds": 32,
+   "spent": 83,
+   "started_points": 415.6,
+   "starts": 37
+  },
+  {
+   "team": "djj66",
+   "adds": 18,
+   "spent": 81,
+   "started_points": 320.6,
+   "starts": 34
+  },
+  {
+   "team": "pandanz",
+   "adds": 16,
+   "spent": 10,
+   "started_points": 283.1,
+   "starts": 22
+  },
+  {
+   "team": "june3573",
+   "adds": 31,
+   "spent": 82,
+   "started_points": 234.2,
+   "starts": 28
+  }
+ ],
+ "my_pickups": [
+  {
+   "player": "Pat Bryant",
+   "pos": "WR",
+   "spent": 0,
+   "starts": 4,
+   "points": 107.9
+  },
+  {
+   "player": "SEA defense",
+   "pos": "DEF",
+   "spent": 2,
+   "starts": 5,
+   "points": 60.7
+  },
+  {
+   "player": "Alvin Kamara",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 2,
+   "points": 38.7
+  },
+  {
+   "player": "Woody Marks",
+   "pos": "RB",
+   "spent": 6,
+   "starts": 4,
+   "points": 32.5
+  },
+  {
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 4,
+   "points": 21.9
+  },
+  {
+   "player": "CHI defense",
+   "pos": "DEF",
+   "spent": 0,
+   "starts": 1,
+   "points": 20.9
+  },
+  {
+   "player": "WAS defense",
+   "pos": "DEF",
+   "spent": 1,
+   "starts": 1,
+   "points": 19.5
+  },
+  {
+   "player": "Keaton Mitchell",
+   "pos": "RB",
+   "spent": 8,
+   "starts": 2,
+   "points": 18.2
+  },
+  {
+   "player": "NE defense",
+   "pos": "DEF",
+   "spent": 1,
+   "starts": 2,
+   "points": 18.2
+  },
+  {
+   "player": "Aaron Rodgers",
+   "pos": "QB",
+   "spent": 0,
+   "starts": 1,
+   "points": 15.2
+  },
+  {
+   "player": "Romeo Doubs",
+   "pos": "WR",
+   "spent": 12,
+   "starts": 2,
+   "points": 15.0
+  },
+  {
+   "player": "CIN defense",
+   "pos": "DEF",
+   "spent": 3,
+   "starts": 1,
+   "points": 9.8
+  },
+  {
+   "player": "Malachi Fields",
+   "pos": "WR",
+   "spent": 0,
+   "starts": 2,
+   "points": 9.4
+  },
+  {
+   "player": "BUF defense",
+   "pos": "DEF",
+   "spent": 3,
+   "starts": 2,
+   "points": 6.7
+  },
+  {
+   "player": "Michael Mayer",
+   "pos": "TE",
+   "spent": 0,
+   "starts": 1,
+   "points": 6.7
+  },
+  {
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "spent": 17,
+   "starts": 1,
+   "points": 5.5
+  },
+  {
+   "player": "DAL defense",
+   "pos": "DEF",
+   "spent": 0,
+   "starts": 1,
+   "points": 4.7
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "pos": "WR",
+   "spent": 0,
+   "starts": 1,
+   "points": 4.0
+  },
+  {
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "spent": 12,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Jalen Hurts",
+   "pos": "QB",
+   "spent": 11,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Jordan Addison",
+   "pos": "WR",
+   "spent": 5,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Makai Lemon",
+   "pos": "WR",
+   "spent": 2,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Seth McGowan",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "J.K. Dobbins",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Tyler Goodson",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Malik Davis",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 0,
+   "points": 0
+  },
+  {
+   "player": "Elijah Mitchell",
+   "pos": "RB",
+   "spent": 0,
+   "starts": 0,
+   "points": 0
+  }
+ ],
+ "defense": [
+  {
+   "week": 1,
+   "team": "PHI",
+   "points": 3.75,
+   "eagles": 3.75,
+   "nfl_avg": 5.5
+  },
+  {
+   "week": 2,
+   "team": "PHI",
+   "points": 4.05,
+   "eagles": 4.05,
+   "nfl_avg": 6.3
+  },
+  {
+   "week": 3,
+   "team": "PHI",
+   "points": 0.35,
+   "eagles": 0.35,
+   "nfl_avg": 5.7
+  },
+  {
+   "week": 4,
+   "team": "BUF",
+   "points": 1.1,
+   "eagles": 3.6,
+   "nfl_avg": 5.1
+  },
+  {
+   "week": 5,
+   "team": "CIN",
+   "points": 9.75,
+   "eagles": 7.6,
+   "nfl_avg": 7.0
+  },
+  {
+   "week": 6,
+   "team": "NE",
+   "points": 7.7,
+   "eagles": 1.5,
+   "nfl_avg": 6.8
+  },
+  {
+   "week": 7,
+   "team": "DAL",
+   "points": 4.7,
+   "eagles": -8.3,
+   "nfl_avg": 4.1
+  },
+  {
+   "week": 8,
+   "team": "NE",
+   "points": 10.5,
+   "eagles": 3.05,
+   "nfl_avg": 7.0
+  },
+  {
+   "week": 9,
+   "team": "SEA",
+   "points": 11.0,
+   "eagles": 15.75,
+   "nfl_avg": 7.9
+  },
+  {
+   "week": 10,
+   "team": "SEA",
+   "points": 13.65,
+   "eagles": null,
+   "nfl_avg": 6.5
+  },
+  {
+   "week": 11,
+   "team": "CHI",
+   "points": 20.95,
+   "eagles": 9.75,
+   "nfl_avg": 6.0
+  },
+  {
+   "week": 12,
+   "team": "WAS",
+   "points": 19.5,
+   "eagles": 9.75,
+   "nfl_avg": 7.7
+  },
+  {
+   "week": 13,
+   "team": "BUF",
+   "points": 5.55,
+   "eagles": 10.4,
+   "nfl_avg": 5.5
+  },
+  {
+   "week": 14,
+   "team": "SEA",
+   "points": 22.1,
+   "eagles": 3.1,
+   "nfl_avg": 5.8
+  },
+  {
+   "week": 15,
+   "team": "SEA",
+   "points": 7.65,
+   "eagles": 1.4,
+   "nfl_avg": 6.3
+  },
+  {
+   "week": 16,
+   "team": "SEA",
+   "points": 6.3,
+   "eagles": 2.45,
+   "nfl_avg": 8.1
+  }
+ ],
+ "lines": {
+  "Josh Allen": [
+   44.06,
+   47.72,
+   14.78,
+   21.23,
+   35.24,
+   23.51,
+   null,
+   29.73,
+   14.53,
+   22.81,
+   12.45,
+   -1.26,
+   25.54,
+   46.7,
+   39.63,
+   33.66
+  ],
+  "Joe Burrow": [
+   15.91,
+   20.08,
+   31.64,
+   29.75,
+   35.31,
+   null,
+   39.82,
+   54.74,
+   41.02,
+   50.11,
+   27.96,
+   20.61,
+   6.72,
+   14.58,
+   19.12,
+   31.07
+  ],
+  "Khalil Shakir": [
+   9.5,
+   7.3,
+   1.85,
+   14.2,
+   12.0,
+   13.65,
+   null,
+   12.15,
+   10.8,
+   8.5,
+   19.05,
+   6.8,
+   22.75,
+   22.05,
+   29.25,
+   27.55
+  ],
+  "Keaton Mitchell": [
+   0.9,
+   5.15,
+   13.95,
+   12.05,
+   6.15,
+   0.4,
+   null,
+   5.55,
+   8.2,
+   0.65,
+   1.85,
+   null,
+   2.05,
+   0,
+   1.9,
+   0.7
+  ],
+  "Braelon Allen": [
+   4.75,
+   8.75,
+   4.7,
+   9.7,
+   24.6,
+   14.4,
+   23.9,
+   30.3,
+   6.15,
+   6.1,
+   11.15,
+   8.65,
+   null,
+   9.55,
+   23.35,
+   26.5
+  ],
+  "Tyler Warren": [
+   10.3,
+   14.65,
+   15.45,
+   9.6,
+   22.4,
+   null,
+   null,
+   6.05,
+   8.9,
+   2.65,
+   3.45,
+   13.3,
+   null,
+   7.15,
+   13.25,
+   22.05
+  ],
+  "Jordan Mason": [
+   12.15,
+   null,
+   null,
+   null,
+   null,
+   null,
+   7.55,
+   2.5,
+   6.45,
+   6.9,
+   5.45,
+   14.25,
+   12.0,
+   11.25,
+   4.3,
+   9.75
+  ],
+  "Dallas Goedert": [
+   24.95,
+   1.4,
+   null,
+   null,
+   10.55,
+   12.85,
+   10.3,
+   7.7,
+   10.5,
+   null,
+   5.05,
+   2.15,
+   null,
+   null,
+   null,
+   7.4
+  ],
+  "Pat Bryant": [
+   8.95,
+   1.85,
+   14.65,
+   8.2,
+   null,
+   null,
+   null,
+   null,
+   16.1,
+   null,
+   6.7,
+   8.95,
+   35.75,
+   18.65,
+   21.9,
+   31.6
+  ],
+  "Dak Prescott": [
+   17.34,
+   42.28,
+   20.69,
+   24.74,
+   12.62,
+   10.2,
+   27.33,
+   21.93,
+   26.67,
+   43.02,
+   50.96,
+   29.17,
+   10.64,
+   null,
+   27.59,
+   23.9
+  ],
+  "Javonte Williams": [
+   24.7,
+   8.0,
+   20.05,
+   32.05,
+   14.95,
+   13.75,
+   28.25,
+   9.45,
+   28.4,
+   8.7,
+   24.85,
+   39.05,
+   7.85,
+   null,
+   10.55,
+   6.65
+  ],
+  "Cam Skattebo": [
+   15.35,
+   10.0,
+   16.0,
+   8.6,
+   8.1,
+   0.0,
+   23.6,
+   null,
+   null,
+   28.7,
+   6.3,
+   7.8,
+   null,
+   7.2,
+   23.7,
+   4.3
+  ],
+  "Ja'Marr Chase": [
+   3.45,
+   26.75,
+   26.05,
+   5.95,
+   21.2,
+   null,
+   17.95,
+   35.6,
+   37.25,
+   42.35,
+   8.1,
+   2.75,
+   34.2,
+   16.0,
+   31.35,
+   14.5
+  ],
+  "Bijan Robinson": [
+   35.3,
+   11.6,
+   43.3,
+   34.2,
+   16.8,
+   7.55,
+   20.95,
+   8.1,
+   31.7,
+   18.45,
+   null,
+   33.3,
+   16.2,
+   14.65,
+   15.0,
+   null
+  ],
+  "Breece Hall": [
+   26.3,
+   15.7,
+   9.75,
+   null,
+   null,
+   null,
+   null,
+   null,
+   12.95,
+   16.3,
+   22.5,
+   2.55,
+   null,
+   9.35,
+   6.9,
+   11.5
+  ],
+  "Terry McLaurin": [
+   3.65,
+   7.5,
+   20.7,
+   null,
+   12.95,
+   3.95,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "whatifs": [
+  {
+   "case": "What happened",
+   "wins": 10,
+   "pf": 1749.4,
+   "changed_weeks": [],
+   "wk15": 105.5,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Perfect lineup every week",
+   "wins": 13,
+   "pf": 1954.6,
+   "changed_weeks": [
+    1,
+    5,
+    12
+   ],
+   "wk15": 128.6,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Always start Sleeper's projection",
+   "wins": 11,
+   "pf": 1759.2,
+   "changed_weeks": [
+    12
+   ],
+   "wk15": 125.3,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Never traded Allen for Burrow",
+   "wins": 9,
+   "pf": 1735.7,
+   "changed_weeks": [
+    10,
+    11,
+    14
+   ],
+   "wk15": 126.0,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Drafted Bijan, not Chase",
+   "wins": 11,
+   "pf": 1749.3,
+   "changed_weeks": [
+    1,
+    3,
+    4,
+    8,
+    10,
+    12,
+    13
+   ],
+   "wk15": 89.2,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Kept Shakir",
+   "wins": 10,
+   "pf": 1757.1,
+   "changed_weeks": [],
+   "wk15": 131.9,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Won Braelon Allen in week 4",
+   "wins": 10,
+   "pf": 1776.7,
+   "changed_weeks": [],
+   "wk15": 105.5,
+   "wk15_opp": 110.18
+  },
+  {
+   "case": "Never traded Warren and Mason",
+   "wins": 10,
+   "pf": 1768.1,
+   "changed_weeks": [],
+   "wk15": 98.1,
+   "wk15_opp": 110.18
+  }
+ ],
+ "ai_calls": [
+  {
+   "week": 4,
+   "kind": "DEF",
+   "start": "CHI",
+   "sit": "BUF",
+   "start_pts": 6.0,
+   "sit_pts": 1.1,
+   "gain": 4.9,
+   "note": "Preferred the Bears over the Bills after switching from the Ravens; the Bills were started"
+  },
+  {
+   "week": 5,
+   "kind": "Skill",
+   "start": "Keaton Mitchell",
+   "sit": "Alvin Kamara",
+   "start_pts": 6.15,
+   "sit_pts": 2.6,
+   "gain": 3.55,
+   "note": "Start Mitchell at RB2"
+  },
+  {
+   "week": 5,
+   "kind": "Skill",
+   "start": "Dalton Kincaid",
+   "sit": "Alvin Kamara",
+   "start_pts": 3.7,
+   "sit_pts": 2.6,
+   "gain": 1.1,
+   "note": "Kincaid ahead of Kamara for the last flex if Chase sat"
+  },
+  {
+   "week": 5,
+   "kind": "DEF",
+   "start": "CIN",
+   "sit": "BUF",
+   "start_pts": 9.75,
+   "sit_pts": -3.25,
+   "gain": 13.0,
+   "note": "Bengals at Miami"
+  },
+  {
+   "week": 6,
+   "kind": "Skill",
+   "start": "Alvin Kamara",
+   "sit": "Rico Dowdle",
+   "start_pts": 15.4,
+   "sit_pts": 8.65,
+   "gain": 6.75,
+   "note": "RB2"
+  },
+  {
+   "week": 8,
+   "kind": "Skill",
+   "start": "Josh Downs",
+   "sit": "Keon Coleman",
+   "start_pts": 12.3,
+   "sit_pts": 1.4,
+   "gain": 10.9,
+   "note": "Last flex"
+  },
+  {
+   "week": 9,
+   "kind": "Skill",
+   "start": "Jordan Mason",
+   "sit": "Dalton Kincaid",
+   "start_pts": 6.45,
+   "sit_pts": 6.3,
+   "gain": 0.15,
+   "note": "Last flex; reversed an earlier table that had Kincaid"
+  },
+  {
+   "week": 10,
+   "kind": "Skill",
+   "start": "Wan'Dale Robinson",
+   "sit": "Josh Downs",
+   "start_pts": 4.0,
+   "sit_pts": 15.8,
+   "gain": -11.8,
+   "note": "Bench Downs in his first game after being traded to Kansas City"
+  },
+  {
+   "week": 11,
+   "kind": "Skill",
+   "start": "Tyler Warren",
+   "sit": "Seth McGowan",
+   "start_pts": 3.45,
+   "sit_pts": 1.8,
+   "gain": 1.65,
+   "note": "Keep Warren in the lineup"
+  },
+  {
+   "week": 11,
+   "kind": "Skill",
+   "start": "Josh Downs",
+   "sit": "Pat Bryant",
+   "start_pts": 10.65,
+   "sit_pts": 6.7,
+   "gain": 3.95,
+   "note": "Last flex"
+  },
+  {
+   "week": 12,
+   "kind": "Skill",
+   "start": "Woody Marks",
+   "sit": "Malachi Fields",
+   "start_pts": 9.05,
+   "sit_pts": 28.75,
+   "gain": -19.7,
+   "note": "Last flex"
+  },
+  {
+   "week": 12,
+   "kind": "Skill",
+   "start": "Braelon Allen",
+   "sit": "Pat Bryant",
+   "start_pts": 8.65,
+   "sit_pts": 8.95,
+   "gain": -0.3,
+   "note": "Last flex; called close"
+  },
+  {
+   "week": 12,
+   "kind": "Skill",
+   "start": "Josh Downs",
+   "sit": "Pat Bryant",
+   "start_pts": 2.55,
+   "sit_pts": 8.95,
+   "gain": -6.4,
+   "note": "Flex"
+  },
+  {
+   "week": 12,
+   "kind": "Skill",
+   "start": "Dallas Goedert",
+   "sit": "Dalton Kincaid",
+   "start_pts": 2.15,
+   "sit_pts": 3.55,
+   "gain": -1.4,
+   "note": "TE"
+  },
+  {
+   "week": 12,
+   "kind": "DEF",
+   "start": "WAS",
+   "sit": "SEA",
+   "start_pts": 19.5,
+   "sit_pts": 6.5,
+   "gain": 13.0,
+   "note": "Stream Washington at Arizona"
+  },
+  {
+   "week": 13,
+   "kind": "DEF",
+   "start": "BUF",
+   "sit": "WAS",
+   "start_pts": 5.55,
+   "sit_pts": -2.2,
+   "gain": 7.75,
+   "note": "Swap Washington for Buffalo at New England"
+  },
+  {
+   "week": 13,
+   "kind": "DEF",
+   "start": "BUF",
+   "sit": "SEA",
+   "start_pts": 5.55,
+   "sit_pts": 11.8,
+   "gain": -6.25,
+   "note": "Buffalo ranked ahead of Seattle vs Dallas"
+  },
+  {
+   "week": 14,
+   "kind": "Skill",
+   "start": "Josh Downs",
+   "sit": "Braelon Allen",
+   "start_pts": 3.7,
+   "sit_pts": 9.55,
+   "gain": -5.85,
+   "note": "Called a coin flip"
+  },
+  {
+   "week": 14,
+   "kind": "Skill",
+   "start": "Josh Downs",
+   "sit": "Romeo Doubs",
+   "start_pts": 3.7,
+   "sit_pts": 10.4,
+   "gain": -6.7,
+   "note": "Doubs ranked last of the flex options"
+  },
+  {
+   "week": 14,
+   "kind": "Skill",
+   "start": "Josh Downs",
+   "sit": "Malachi Fields",
+   "start_pts": 3.7,
+   "sit_pts": 0.0,
+   "gain": 3.7,
+   "note": "Not a coin flip"
+  },
+  {
+   "week": 15,
+   "kind": "Skill",
+   "start": "Woody Marks",
+   "sit": "Romeo Doubs",
+   "start_pts": 4.85,
+   "sit_pts": 6.2,
+   "gain": -1.35,
+   "note": "About a 3-point edge"
+  }
+ ],
+ "ai_summary": {
+  "DEF": {
+   "calls": 5,
+   "right": 4,
+   "net": 32.4
+  },
+  "Skill": {
+   "calls": 16,
+   "right": 8,
+   "net": -21.8
+  }
+ },
+ "lineups": [
+  {
+   "week": 1,
+   "actual": 126.51,
+   "autopilot": 126.5,
+   "best": 165.6
+  },
+  {
+   "week": 2,
+   "actual": 155.02,
+   "autopilot": 155.0,
+   "best": 179.6
+  },
+  {
+   "week": 3,
+   "actual": 112.78,
+   "autopilot": 106.0,
+   "best": 129.4
+  },
+  {
+   "week": 4,
+   "actual": 111.58,
+   "autopilot": 113.7,
+   "best": 124.0
+  },
+  {
+   "week": 5,
+   "actual": 134.84,
+   "autopilot": 125.6,
+   "best": 144.9
+  },
+  {
+   "week": 6,
+   "actual": 99.76,
+   "autopilot": 99.8,
+   "best": 105.7
+  },
+  {
+   "week": 7,
+   "actual": 103.41,
+   "autopilot": 103.4,
+   "best": 105.4
+  },
+  {
+   "week": 8,
+   "actual": 136.43,
+   "autopilot": 136.4,
+   "best": 139.7
+  },
+  {
+   "week": 9,
+   "actual": 142.18,
+   "autopilot": 139.2,
+   "best": 150.5
+  },
+  {
+   "week": 10,
+   "actual": 149.16,
+   "autopilot": 149.2,
+   "best": 177.1
+  },
+  {
+   "week": 11,
+   "actual": 128.66,
+   "autopilot": 130.6,
+   "best": 130.6
+  },
+  {
+   "week": 12,
+   "actual": 106.86,
+   "autopilot": 133.1,
+   "best": 140.9
+  },
+  {
+   "week": 13,
+   "actual": 136.32,
+   "autopilot": 134.8,
+   "best": 142.6
+  },
+  {
+   "week": 14,
+   "actual": 105.88,
+   "autopilot": 105.9,
+   "best": 118.7
+  },
+  {
+   "week": 15,
+   "actual": 105.52,
+   "autopilot": 125.3,
+   "best": 128.6
+  },
+  {
+   "week": 16,
+   "actual": 152.42,
+   "autopilot": 152.4,
+   "best": 170.6
+  }
+ ]
+}

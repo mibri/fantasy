@@ -8,6 +8,7 @@ unusual enough that off-the-shelf rankings are systematically wrong for it.
 - **[Live draft board](https://claude.ai/code/artifact/36285c62-c9f5-4f37-b2b1-6d32def47087)** — use it during the draft; tap players off as they go
 - `docs/methodology.md` — how it was built, including the errors found along the way
 - `docs/strategy.md` — the same plan in markdown
+- **[2026 season retrospective](docs/season_2026_retrospective.md)** — how the season went and how good the AI advice was
 
 ## The headline
 
